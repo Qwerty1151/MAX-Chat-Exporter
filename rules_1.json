@@ -1,0 +1,172 @@
+[
+  {
+    "id": 9001,
+    "priority": 1000,
+    "action": {
+      "type": "allow"
+    },
+    "condition": {
+      "initiatorDomains": [
+        "web.max.ru"
+      ],
+      "resourceTypes": [
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "media",
+        "xmlhttprequest",
+        "websocket",
+        "webtransport",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 9002,
+    "priority": 1000,
+    "action": {
+      "type": "allow"
+    },
+    "condition": {
+      "initiatorDomains": [
+        "web.max.ru"
+      ],
+      "urlFilter": "|https://web.max.ru/_app/immutable/",
+      "resourceTypes": [
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "media",
+        "xmlhttprequest"
+      ]
+    }
+  },
+  {
+    "id": 2001,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.apptracer.ru/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2002,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.google-analytics.com/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2003,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.googletagmanager.com/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2004,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.doubleclick.net/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2005,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.facebook.com/tr/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2006,
+    "priority": 1000,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "*://*.mc.yandex.ru/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "script",
+        "image",
+        "ping",
+        "media",
+        "font",
+        "websocket",
+        "webtransport",
+        "other"
+      ]
+    }
+  }
+]
